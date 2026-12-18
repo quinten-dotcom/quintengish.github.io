@@ -26,12 +26,44 @@ const clips=[
   "Plan a pixel-art explainer from my narration. Keep the camera at one desk. Show the payment arriving twice, then break the pattern and let the audience see what changed."
  ],
  [
-  "style-12",
-  "Split Shift",
-  "What changed when AI joined the team?",
+  "style-18",
+  "Proof Strip",
+  "How do you turn an angle into a live ad?",
   11,
-  "Two physical keys lock together as the boundary between writing and buying disappears.",
-  "Split my portrait down the middle, then snap the copy and media keys into one AI-assisted control."
+  "A camera product moves through research, copy, design and launch on a continuous film strip.",
+  "Run an amber negative strip beside my interview and build a camera ad frame by frame."
+ ],
+ [
+  "style-45",
+  "June Bloom",
+  "How specific is the outcome you promise?",
+  8,
+  "As a garden becomes roses by June, the opening petals give the reader a picture and a deadline.",
+  "Turn a vague garden promise into a specific outcome by opening three roses as the deadline appears."
+ ],
+ [
+  "style-39",
+  "Signal Pair",
+  "How did copy and media buying become one role?",
+  12,
+  "The plug closes the gap while both labels stay visible, showing that one person still needs both skills.",
+  "Machine a brass plug and socket, label them COPY and MEDIA, and join them on the shift to one person."
+ ],
+ [
+  "style-04",
+  "Café Margins",
+  "What did the café ad sell?",
+  13,
+  "Crossing out the creator credit and drawing three cups makes the difference between making an ad and winning orders visible. The café and orders are fictional.",
+  "Sketch a shrinking agency in ballpoint on a café napkin, then turn one advertised cup into three orders."
+ ],
+ [
+  "style-28",
+  "Popcorn Palace",
+  "What should an ad make people do?",
+  10,
+  "The audience raises popcorn after the marquee changes, giving the ad a visible outcome beyond the wording.",
+  "Animate an octopus turning a movie-night idea into a popcorn ad, then show what the audience does."
  ],
  [
   "style-20",
@@ -39,7 +71,103 @@ const clips=[
   "Why learn to write when AI can draft?",
   13,
   "Watching a press print the same promise over and over makes the value of a specific human edit visible.",
-  "Turn a generic promise into a concrete outcome for a new photographer."
+  "Start with a vague promise coming off a printing press. Mark up one sheet and replace the promise with a specific thing my customer wants to do. Keep the rhythm of the rollers until the edit lands."
+ ],
+ [
+  "style-14",
+  "Till Roll",
+  "What will a business pay for every month?",
+  11,
+  "The receipt crosses out isolated tasks and prints the sale that gives them value.",
+  "Feed a paper receipt out below me, void words and clicks, then print the work that led to a sale."
+ ],
+ [
+  "style-48",
+  "Dead Ends",
+  "What has your reader already tried?",
+  9,
+  "Three colored trails stop at different walls so each failed attempt stays visible alongside the others.",
+  "Build an isometric maze and send three colored balls into separate dead ends, leaving their paths visible."
+ ],
+ [
+  "style-43",
+  "Wheel Thrown",
+  "What makes a skill worth paying for?",
+  9,
+  "The clay gains a useful shape before the glaze arrives, making the order of skill and polish visible.",
+  "Spin a low clay bowl into a tall vase, run a teal glaze down the ridges and finish with a sprig."
+ ],
+ [
+  "style-05",
+  "Paper Tide",
+  "What makes a cheaper ad worth buying?",
+  10,
+  "The fish show what the boat caught before the mechanical whale sends a whole fleet to sea.",
+  "Cut a paper harbor from layered color, send a boat after golden fish and let a clockwork whale launch the next boats."
+ ],
+ [
+  "style-31",
+  "Headline Harvest",
+  "How do you turn one headline test into the next?",
+  9,
+  "Bees visit two headline flowers at different rates, and seeds from the winner start the next round. Check which clicks became qualified sales before choosing a winner.",
+  "Turn a windmill through four steps. Find a need, draft two headlines, compare click rates and build on the winner."
+ ],
+ [
+  "style-36",
+  "Optical Bench",
+  "What makes an AI video look real?",
+  8,
+  "Separating the lens elements and bringing them back into focus shows how the underlying model affects realism.",
+  "Animate a blue glass lens breaking into five rings, then close the iris on the word real."
+ ],
+ [
+  "style-16",
+  "Paste Up",
+  "Can one person write the ad and buy the media?",
+  9,
+  "A pencil and a target come together on a single torn portrait so the two skills read as one role.",
+  "Make a pink photocopied zine with two torn portraits of me that collapse into one as I describe the job."
+ ],
+ [
+  "style-25",
+  "Crowd Census",
+  "How many people fit your headline?",
+  14,
+  "The count changes as the view widens from one intended reader to everyone who shares the same need. The crowd is fictional.",
+  "Start with a portrait of the buyer I want. Pull back to reveal how many people could say yes to my generic hook. Use illustrated stand-ins and then give me one more specific version of the hook."
+ ],
+ [
+  "style-38",
+  "Candy Rail",
+  "Why keep a stumble in the script?",
+  13,
+  "A marble doubles back on the rail at the spoken stutter so the viewer can feel the break in rhythm.",
+  "Track a striped marble down curved rails and reverse it briefly in sync with the repeated sounds."
+ ],
+ [
+  "style-34",
+  "Timber Crossing",
+  "What makes a skill valuable?",
+  9,
+  "The rabbit can cross only after the last log lands, showing why solving a real problem gives the work value.",
+  "Have a beaver bridge a stream one log at a time so a waiting rabbit can cross."
+ ],
+ [
+  "style-47",
+  "Gold Cut",
+  "What makes your solution different?",
+  9,
+  "One key grows a distinct set of teeth so the viewer can see which part of the solution has changed.",
+  "Fill the screen with identical keys, then isolate one and reshape its teeth in gold."
+ ],
+ [
+  "style-07",
+  "The Watching Sun",
+  "Where do the jobs go when an agency shrinks?",
+  14,
+  "Three staircases merge into one entrance so viewers can see where the work goes as roles converge.",
+  "Blink a giant engraved eye over a tiled horizon, let a mouth swallow pay and merge three staircases under one arch."
  ],
  [
   "style-13",
@@ -55,15 +183,47 @@ const clips=[
   "Can you hear the repeated opening?",
   10,
   "Aligning three sentence openings on a moving trace shows the rhythm a reader can predict.",
-  "Write three short lines with the same opening, then vary the rhythm of the second."
+  "Align three lines of my ad on a moving monitor. Highlight the repeated opening words together, then rewrite one line and let its rhythm break away from the others."
  ],
  [
-  "style-22",
-  "Iris Study",
-  "Which words give an AI draft away?",
-  8,
-  "A contracting pupil brings a vague adjective into focus before a measurable action takes its place.",
-  "Replace “seamless checkout” with a precise description of what the buyer does."
+  "style-32",
+  "Neon Airmail",
+  "How do you tailor outreach to a business?",
+  9,
+  "Three paper planes deliver different suggestions that viewers can match to the products in each window.",
+  "Light up a bakery, florist and bike shop, then deliver a distinct pitch based on each display."
+ ],
+ [
+  "style-40",
+  "Pencil Propulsion",
+  "What does an ad strategist actually do?",
+  9,
+  "Each task adds a labeled stage to the pencil rocket so the viewer can follow an ad from angle to launch.",
+  "Build a pencil rocket one stage at a time and ignite it when all five campaign tasks are in place."
+ ],
+ [
+  "style-44",
+  "Selective Gaze",
+  "Whose attention should your hook catch?",
+  13,
+  "Closing the surrounding eyes leaves one reader in focus and shows who the opening line is for.",
+  "Animate a crowd of eyes turning toward one red iris, then close every eye except that one."
+ ],
+ [
+  "style-06",
+  "Orchard Study",
+  "How can one operator cover three roles?",
+  11,
+  "Three stems join at one root while the bee and fruit connect attracting a buyer to making a sale.",
+  "Animate a botanical engraving where copy, art and ads bloom on one stem and a visiting bee sets fruit."
+ ],
+ [
+  "style-17",
+  "Phosphor",
+  "How do you tell a click from a result?",
+  12,
+  "A click pulses through a rotating network and resolves into a parcel when the sale arrives.",
+  "Track my voice on a cyan cathode ray display, send a cursor around a wire globe and resolve it into an order."
  ],
  [
   "style-23",
@@ -71,7 +231,47 @@ const clips=[
   "What are the two jobs of a message?",
   14,
   "A moving switch sends two kinds of cargo down separate tracks so you can follow both audience decisions at once.",
-  "Write a line for experienced runners that lets beginners know the pace will be too fast."
+  "Build an overhead conveyor with two kinds of cargo. Introduce the two audiences before the switch moves. Split the lanes when I explain the second job of the headline."
+ ],
+ [
+  "style-49",
+  "Double Exposure",
+  "Where should a call to action go?",
+  10,
+  "Unfolding the ad reveals how the same invitation can reach someone who skims and someone who reads to the end.",
+  "Pull a photography ad out of an envelope and repeat its third-line invitation after the workshop details."
+ ],
+ [
+  "style-29",
+  "Twin Orbits",
+  "Where do copywriting and media buying meet?",
+  8,
+  "The train crosses both orbits through one AI hub, showing how a writer can also plan where the ad goes.",
+  "Draw two planets for copy and media buying, then connect them with a single glowing railway."
+ ],
+ [
+  "style-41",
+  "Emerald Mint",
+  "How does creative work become valuable to a client?",
+  13,
+  "The press turns a decorative star into currency before the coins multiply, placing proof of value ahead of scale.",
+  "Flip a gold token, stamp a dollar sign into its face and build three stacks on the final phrase."
+ ],
+ [
+  "style-10",
+  "Studio Section",
+  "What does a one-person agency look like?",
+  9,
+  "As the floors fold together, three working screens make it clear which tasks remain at the desk.",
+  "Draft a rotating blueprint of three agency floors and collapse them into one desk with animated copy, art and ad monitors."
+ ],
+ [
+  "style-15",
+  "Ridgeline",
+  "Where should the ad trail end?",
+  9,
+  "The climb continues past making and running the ad until a sale marks the summit.",
+  "Turn the mountain view behind me into a layered landscape and trace a switchback from making ads to reporting sales."
  ],
  [
   "style-24",
@@ -79,7 +279,127 @@ const clips=[
   "Who else will your offer attract?",
   8,
   "Different moths following the same flower show why attracting an ideal buyer only answers half the question.",
-  "Name the buyer your headline attracts and one unintended reader who could also say yes."
+  "Draw a flower that attracts two different kinds of moth. Let the first land before you reveal who else my headline is inviting. Give me a rewritten hook that narrows the audience."
+ ],
+ [
+  "style-37",
+  "Ribbon Red",
+  "Where should you add your own voice?",
+  12,
+  "Watching a typewriter replace a stiff sentence with a conversational line gives the viewer a concrete rewrite to try.",
+  "Build a red typewriter and have its keys strike out a formal line, then type a more spoken version."
+ ],
+ [
+  "style-35",
+  "Photo Finish",
+  "What belongs in a portfolio case study?",
+  14,
+  "A close race becomes a marked photograph beside three questions about the test, the outcome and the lesson.",
+  "Freeze a race at the finish line, develop the photo and mount it beside three questions about the evidence."
+ ],
+ [
+  "style-46",
+  "Markdown Sprint",
+  "What sets her apart when everyone cuts prices?",
+  10,
+  "Watching three tags fall to the same price shows how quickly a discount loses its advantage.",
+  "Open with “What sets her apart?” and race three price tags downward until they tie at the finish."
+ ],
+ [
+  "style-08",
+  "Pressure Type",
+  "What survives when AI compresses three roles?",
+  11,
+  "The rollers physically squeeze the words for three tasks into one job with a beating pulse.",
+  "Animate a two-color press that chews up type, compresses copy, art and ads, and prints a living job."
+ ],
+ [
+  "style-19",
+  "Double Helix",
+  "What does an AI creative strategist combine?",
+  8,
+  "Two colored strands twist into a single helix while the job title comes into focus.",
+  "Float my portrait in an ivory circle and braid glass beads for writing and media buying into one helix."
+ ],
+ [
+  "style-27",
+  "Orbital Cut",
+  "Who should your copy pull in?",
+  11,
+  "The curved paths show how one line can draw the right readers into orbit while sending others away.",
+  "Put my offer at the center of an orbit. Write a line that attracts the right people and a qualifier that sends the wrong people off on their own path. Keep the product fixed as the paths change."
+ ],
+ [
+  "style-42",
+  "Awning Avenue",
+  "How can AI help you personalize outreach?",
+  9,
+  "A coffee cup and matching shop name on the letter show how a detail about the lead can shape the message.",
+  "Track across three miniature storefronts, focus on the coffee shop and tuck a note with its own cup motif into a cream envelope."
+ ],
+ [
+  "style-11",
+  "One Current",
+  "How can the work change while the job survives?",
+  14,
+  "Three koi become one, then the surviving fish follows an ad to a sale and leaps over the waves.",
+  "Draw patterned koi in flowing ink, join their paths under AI and send one gold fish above a woodblock sea."
+ ],
+ [
+  "style-50",
+  "Past Tense",
+  "Could you write to yourself five years ago?",
+  13,
+  "The hand sweeps backward between two faces so the viewer can picture writing to a younger self.",
+  "Sweep a clock hand backward between mirrored portraits, then close both sets of eyes on the word feel."
+ ],
+ [
+  "style-30",
+  "Launch Works",
+  "What goes into launching an ad?",
+  8,
+  "Each rocket section stays visible as the next one locks in, so viewers can trace the campaign back to its angle.",
+  "Build a rocket from an angle, copy, creative and campaign structure, then launch it with one pilot."
+ ],
+ [
+  "style-22",
+  "Iris Study",
+  "Which words give an AI draft away?",
+  8,
+  "A contracting pupil brings a vague adjective into focus before a measurable action takes its place.",
+  "Fill the screen with an iris. Put my most generic phrase in the pupil. As the eye refocuses, replace that phrase with the single action a customer can take. Keep both versions readable on a phone."
+ ],
+ [
+  "style-09",
+  "Moonlit Mechanics",
+  "Would the same trick cost less with a machine?",
+  10,
+  "Repeating the rabbit reveal with visible gears lets viewers compare the production methods while the payoff stays familiar.",
+  "Stage a rabbit reveal above a brass rooftop dome, then repeat it with clockwork under a crescent moon and mint footlights."
+ ],
+ [
+  "style-12",
+  "Split Shift",
+  "What changed when AI joined the team?",
+  11,
+  "Two physical keys lock together as the boundary between writing and buying disappears.",
+  "Split my portrait down the middle, then snap the copy and media keys into one AI-assisted control."
+ ],
+ [
+  "style-26",
+  "Spill Test",
+  "Is your audience bucket too big?",
+  9,
+  "As the bucket stretches, the extra space catches two extra streams that were falling outside.",
+  "Turn my headline into the opening of a bucket. Widen it until both the intended and unintended audiences start landing inside. Make them distinct by shape as well as color."
+ ],
+ [
+  "style-33",
+  "Reef Riders",
+  "Can one person write and place an ad?",
+  8,
+  "Two fish board one submarine, keeping the tasks of writing the ad and buying its placement visible together.",
+  "Animate a copywriting fish and a media-buying fish taking a shared AI submarine through a reef."
  ]
 ]
 const tiles=all('.exGrid [data-film]'),picks=all('[data-pick]'),search=$('#findStyle'),more=$('#moreFilms')
@@ -238,8 +558,8 @@ function openClip(name,fromLink=false){
  $('#player small').textContent='I recorded this narration. The film uses custom animation made for this gallery.'
  $('#player .copybtn').textContent='Copy prompt'
  const track=document.createElement('track')
- track.kind='captions';track.label='English';track.srclang='en';track.src=id+'.vtt?v=778ae685bd'
- film.pause();film.preload=fromLink?'metadata':'auto';film.replaceChildren(track);film.poster=id+'.jpg';film.src=id+'.mp4?v=778ae685bd';film.load()
+ track.kind='captions';track.label='English';track.srclang='en';track.src=id+'.vtt?v=be3a6651d6'
+ film.pause();film.preload=fromLink?'metadata':'auto';film.replaceChildren(track);film.poster=id+'.jpg';film.src=id+'.mp4?v=be3a6651d6';film.load()
  if(!player.open){player.showModal();player.scrollTop=0}
  sync();syncDeck()
  if(fromLink)showPlay()
