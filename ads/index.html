@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Quinten Gish | Ads for Info-Space Coaches</title>
+<meta name="description" content="Work with me directly. I write the copy, make the creatives and manage your ads from A to Z.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400..900;1,400..900&family=Inter:wght@400..800&display=swap" rel="stylesheet">
+<style>
+
+/* Variant C v2 (10.09.2026): colors, type, sizes and spacing measured off the reference page (see measure.json). */
+:root {
+  --bg: #ffffff;
+  --line: #e5ebf5;
+  --line-strong: #d3deef;
+  --blue: #2563eb;
+  --blue-deep: #1d4ed8;
+  --blue-bright: #3b82f6;
+  --ink: #0a1020;
+  --ink-muted: #5a6b85;
+  --ink-dim: #8a97ac;
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --display: "Archivo", "Inter", sans-serif;
+}
+* , *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); overflow-x: hidden; }
+p, h1, h2 { margin: 0; padding: 0; }
+img, svg, iframe, video { display: block; max-width: 100%; }
+button { font: inherit; }
+
+/* the page block: white page, one centered block with the soft blue glow at the top */
+.c-root { display: block; position: relative; width: calc(100% - 20px); max-width: 1150px; margin: 40px auto 40px; padding: 0;
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(1100px 560px at 50% -8%, #ebf3ff 0%, rgba(235, 243, 255, 0) 62%),
+    radial-gradient(760px 420px at 100% 0%, rgba(235, 243, 255, 0.7) 0%, rgba(235, 243, 255, 0) 70%);
+  color: var(--ink); font-size: 16px; line-height: 1.6; text-align: center; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+.c-inner { width: 100%; max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+/* 1. two-part pill */
+.c-topbar { display: flex; justify-content: center; padding: clamp(22px, 4vw, 36px) 20px 0; }
+.c-pill { display: inline-flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 16px; margin: 0; padding: 12px 26px;
+  border: 1px solid var(--line-strong); border-radius: 999px; background: rgba(255, 255, 255, 0.86); box-shadow: 0 10px 26px -18px rgba(15, 35, 75, 0.35);
+  font-size: 11.5px; font-weight: 700; line-height: 1.5; letter-spacing: 0.14em; text-transform: uppercase; text-align: center; color: var(--ink-dim); }
+.c-pill__lead { color: var(--blue); }
+.c-pill__rule { width: 1px; height: 14px; background: var(--line-strong); }
+.c-pill__tail { font-weight: 500; color: var(--ink-dim); }
+.c-pill__tail strong { color: var(--ink); font-weight: 800; }
+
+/* hero */
+.c-hero { display: flex; flex-direction: column; align-items: center; text-align: center; padding: clamp(48px, 7vw, 86px) 0 clamp(56px, 7vw, 88px); }
+.c-eyebrow { margin: 0 0 clamp(20px, 3vw, 28px); color: var(--blue); font-family: var(--sans); font-size: clamp(10.5px, 1.5vw, 12.5px); font-weight: 800;
+  letter-spacing: 0.2em; text-transform: uppercase; text-wrap: balance; }
+.c-title { margin: 0; max-width: 900px; font-family: var(--display); font-weight: 900; font-size: clamp(34px, 6.4vw, 72px); line-height: 1.02;
+  letter-spacing: -0.025em; color: var(--ink); }
+.c-mark { padding: 0 0.06em; background-image: linear-gradient(180deg, transparent 70%, rgba(37, 99, 235, 0.2) 70%);
+  -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.c-sub { margin: clamp(22px, 3vw, 28px) 0 0; max-width: 600px; color: var(--ink-muted); font-size: clamp(15px, 2vw, 18px); font-weight: 400; line-height: 1.55; }
+
+/* video: poster + one play button, our own MP4 underneath */
+.c-video { width: 100%; max-width: 880px; margin: clamp(36px, 5vw, 54px) auto 0; }
+.c-video__inner { position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; border: 1px solid var(--line); border-radius: 20px; background: #0b1220;
+  box-shadow: 0 34px 70px -34px rgba(12, 26, 55, 0.45), 0 8px 22px -14px rgba(12, 26, 55, 0.22); }
+.c-video__inner video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; background: #0b1220; cursor: pointer; }
+.c-poster { position: absolute; inset: 0; z-index: 2; display: block; width: 100%; height: 100%; margin: 0; padding: 0; border: 0; background: #0b1220;
+  cursor: pointer; -webkit-appearance: none; appearance: none; -webkit-tap-highlight-color: transparent; }
+.c-poster[hidden] { display: none; }
+.c-poster img { width: 100%; height: 100%; object-fit: cover; border-radius: 0; }
+.c-poster__scrim { position: absolute; inset: 0; background: rgba(10, 18, 34, 0.08); transition: background 0.25s var(--ease); }
+.c-poster:hover .c-poster__scrim, .c-poster:focus-visible .c-poster__scrim { background: rgba(10, 18, 34, 0.22); }
+.c-poster__play { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); display: grid; place-items: center; width: clamp(64px, 9vw, 86px);
+  aspect-ratio: 1; border-radius: 50%; background: var(--blue); box-shadow: 0 0 0 9px rgba(255, 255, 255, 0.55), 0 18px 34px -10px rgba(20, 45, 95, 0.55);
+  transition: transform 0.22s var(--ease), background 0.22s var(--ease); }
+.c-poster__play svg { width: 40%; height: 40%; fill: #ffffff; transform: translateX(6%); }
+.c-poster:hover .c-poster__play { transform: translate(-50%, -50%) scale(1.07); background: var(--blue-bright); }
+.c-poster:focus-visible { outline: 3px solid var(--blue-bright); outline-offset: 4px; }
+
+/* player bar: only shows once the video has started (pause, seek, mute, full screen) */
+.c-bar { display: flex; align-items: center; gap: 12px; margin-top: 14px; padding: 8px 14px 8px 8px; border: 1px solid var(--line); border-radius: 999px;
+  background: #fff; box-shadow: 0 10px 26px -18px rgba(15, 35, 75, 0.35); }
+.c-bar[hidden] { display: none; }
+.c-bar__play { flex: none; width: 40px; height: 40px; border-radius: 50%; border: 0; cursor: pointer; display: grid; place-items: center;
+  background: linear-gradient(180deg, var(--blue-bright) 0%, var(--blue) 52%, var(--blue-deep) 100%); box-shadow: 0 1px 0 rgba(255,255,255,0.35) inset; }
+.c-bar__play .i-pause, .is-playing .c-bar__play .i-play { display: none; }
+.is-playing .c-bar__play .i-pause { display: block; }
+.c-bar__track { position: relative; flex: 1; min-width: 0; height: 22px; cursor: pointer; touch-action: none; }
+.c-bar__track::before { content: ""; position: absolute; left: 0; right: 0; top: 9px; height: 4px; border-radius: 4px; background: var(--line); }
+.c-bar__buf, .c-bar__fill { position: absolute; left: 0; top: 9px; height: 4px; border-radius: 4px; width: 0; }
+.c-bar__buf { background: var(--line-strong); }
+.c-bar__fill { background: var(--blue); }
+.c-bar__knob { position: absolute; top: 4px; left: 0; width: 14px; height: 14px; margin-left: -7px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 3px var(--blue), 0 2px 6px rgba(12,26,55,0.25); }
+.c-bar__track:focus-visible { outline: 2px solid var(--blue-bright); outline-offset: 4px; border-radius: 6px; }
+.c-bar__time { flex: none; font: 500 13px/1 var(--sans); font-variant-numeric: tabular-nums; color: var(--ink-dim); }
+.c-bar__icon { flex: none; width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--line-strong); cursor: pointer; display: grid; place-items: center; background: #fff; color: var(--ink-muted); }
+.c-bar__icon:hover { border-color: var(--blue); color: var(--blue-deep); background: #eff6ff; }
+.c-video .i-muted, .c-video.is-muted .i-sound { display: none; }
+.c-video.is-muted .i-muted { display: block; }
+
+/* call to action */
+.c-cta { display: flex; flex-direction: column; align-items: center; margin-top: clamp(36px, 5vw, 52px); }
+.c-btn { display: inline-flex; align-items: center; justify-content: center; gap: 14px; min-height: 68px; padding: 0 clamp(34px, 6vw, 60px); border: 0; border-radius: 999px;
+  background: linear-gradient(180deg, var(--blue-bright) 0%, var(--blue) 52%, var(--blue-deep) 100%); color: #ffffff; font-family: var(--display);
+  font-size: clamp(17px, 2.4vw, 21px); font-weight: 800; letter-spacing: 0.01em; line-height: 1.2; text-decoration: none; white-space: nowrap; cursor: pointer;
+  -webkit-appearance: none; appearance: none;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.35) inset, 0 18px 38px -16px rgba(37, 99, 235, 0.7), 0 4px 12px -6px rgba(12, 26, 55, 0.3);
+  transition: transform 0.22s var(--ease), box-shadow 0.22s var(--ease), filter 0.22s var(--ease); }
+.c-btn svg { width: 22px; height: 22px; flex: none; stroke: currentColor; transition: transform 0.22s var(--ease); }
+.c-btn:hover, .c-btn:focus-visible { transform: translateY(-3px); filter: brightness(1.05);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.4) inset, 0 26px 50px -18px rgba(37, 99, 235, 0.8), 0 6px 16px -8px rgba(12, 26, 55, 0.32); }
+.c-btn:hover svg { transform: translateX(4px); }
+.c-btn:active { transform: translateY(-1px); }
+.c-btn:focus-visible { outline: 3px solid rgba(37, 99, 235, 0.45); outline-offset: 4px; }
+.c-micro { margin: 18px 0 0; color: var(--ink-dim); font-size: 13px; letter-spacing: 0.01em; }
+
+/* footer */
+.c-footer { max-width: 720px; margin: 0 auto; padding: clamp(34px, 5vw, 52px) 24px clamp(40px, 6vw, 60px); border-top: 1px solid var(--line); text-align: center; }
+.c-footer p { margin: 0 0 10px; color: var(--ink-dim); font-size: 12px; line-height: 1.65; }
+.c-footer p.c-footer__muted { margin-bottom: 0; color: #a8b3c5; }
+
+/* soft rise-in on load */
+.c-reveal { opacity: 0; transform: translateY(16px); animation: c-reveal-in 0.8s var(--ease) forwards; }
+.c-reveal--1 { animation-delay: 0.04s; } .c-reveal--2 { animation-delay: 0.12s; } .c-reveal--3 { animation-delay: 0.2s; } .c-reveal--4 { animation-delay: 0.3s; }
+@keyframes c-reveal-in { to { opacity: 1; transform: none; } }
+
+
+
+/* responsive (same break points as the reference) */
+@media (max-width: 860px) {
+  .c-pill { font-size: 10.5px; padding: 11px 20px; gap: 10px; }
+  .c-pill__rule { display: none; }
+  .c-pill__lead, .c-pill__tail { display: block; width: 100%; }
+  .c-title { font-size: clamp(32px, 9vw, 50px); line-height: 1.05; }
+  .c-btn { width: 100%; max-width: 420px; }
+  .c-bar__time { display: none; }
+}
+@media (max-width: 420px) {
+  .c-title { font-size: clamp(29px, 10vw, 40px); }
+  .c-btn { min-height: 62px; gap: 10px; }
+  .c-micro { font-size: 12px; }
+  .c-bar [data-mute] { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .c-reveal { opacity: 1; transform: none; animation: none !important; }
+  .c-btn, .c-poster__play, .c-modal, .c-modal__dialog { transition: none; }
+}
+
+
+.a-sec{padding:clamp(48px,7vw,88px) 0 0}
+.a-h2{font-family:var(--display);font-weight:900;font-size:clamp(28px,4.6vw,48px);line-height:1.05;letter-spacing:-.025em;color:var(--ink);max-width:820px;margin:0 auto}
+.a-lead{margin:18px auto 0;max-width:620px;color:var(--ink-muted);font-size:clamp(15px,2vw,18px);line-height:1.55}
+.a-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:clamp(28px,4vw,44px);text-align:left}
+.a-card{border:1px solid var(--line);border-radius:20px;background:#fff;padding:clamp(20px,3vw,28px);box-shadow:0 22px 50px -34px rgba(12,26,55,.4)}
+.a-card__tag{font-size:11.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--blue)}
+.a-card__stat{margin-top:10px;font-family:var(--display);font-weight:900;font-size:clamp(22px,3vw,30px);line-height:1.12;letter-spacing:-.02em;color:var(--ink)}
+.a-card__body{margin-top:10px;color:var(--ink-muted);font-size:16px;line-height:1.55}
+.a-card--wide{grid-column:span 2}
+.a-ads{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:clamp(28px,4vw,44px);text-align:left;align-items:start}
+.a-ad{border:1px solid var(--line);border-radius:20px;background:#fff;padding:14px 14px 22px;box-shadow:0 22px 50px -34px rgba(12,26,55,.4)}
+.a-ad__media{position:relative;border-radius:14px;overflow:hidden;background:#0b1220;aspect-ratio:4/5}
+.a-ad__media video,.a-ad__media iframe,.a-ad__media img{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover;background:#0b1220}
+.a-ad__media--fb{aspect-ratio:9/16}
+.a-ad__media--fb iframe{object-fit:initial}
+.a-ad__play{position:absolute;inset:0;z-index:2;border:0;padding:0;margin:0;background:transparent;cursor:pointer;display:grid;place-items:center;-webkit-tap-highlight-color:transparent}
+.a-ad__play i{display:grid;place-items:center;width:70px;aspect-ratio:1;border-radius:50%;background:var(--blue);box-shadow:0 0 0 8px rgba(255,255,255,.55),0 16px 30px -10px rgba(20,45,95,.55);transition:transform .22s var(--ease)}
+.a-ad__play:hover i{transform:scale(1.07)}
+.a-ad__play svg{width:28px;height:28px;fill:#fff;transform:translateX(2px)}
+.a-ad__tag{margin:18px 6px 0;font-size:11.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--blue)}
+.a-ad__stat{margin:8px 6px 0;font-family:var(--display);font-weight:900;font-size:clamp(21px,2.4vw,26px);line-height:1.12;letter-spacing:-.02em;color:var(--ink)}
+.a-ad__body{margin:10px 6px 0;color:var(--ink-muted);font-size:15.5px;line-height:1.55}
+.a-ps{margin:clamp(30px,4vw,44px) auto 0;max-width:560px;color:var(--ink-muted);font-size:15px;line-height:1.6}
+.a-ps b{color:var(--ink)}
+.c-hero{padding-bottom:clamp(40px,5vw,60px)}
+@media (max-width:860px){.a-cards{grid-template-columns:1fr}.a-card--wide{grid-column:auto}.a-ads{grid-template-columns:1fr;max-width:440px;margin-left:auto;margin-right:auto}}
+
+</style>
+</head>
+<body>
+<main class="c-root">
+  <div class="c-topbar"><p class="c-pill"><span class="c-pill__lead">For Coaches In The Info-Space Doing $50K+/Month</span><span class="c-pill__rule" aria-hidden="true"></span><span class="c-pill__tail"><strong>$15M+</strong> in client ads managed</span></p></div>
+  <div class="c-inner">
+    <div class="c-hero">
+      <p class="c-eyebrow c-reveal c-reveal--1">One person. Copy, creative and ads.</p>
+      <h1 class="c-title c-reveal c-reveal--2">I Take Ownership of Your Ads and <span class="c-mark">Scale Them Profitably</span></h1>
+      <p class="c-sub c-reveal c-reveal--3">You work with me directly. I write the copy, make and edit the creatives and manage the ads from A to Z. Not an agency.</p>
+      <div class="c-video c-reveal c-reveal--4" id="vsl">
+        <div class="c-video__inner">
+          <video preload="none" playsinline controlslist="nodownload" src="/vsl/quinten-vsl.mp4" hidden></video>
+          <button class="c-poster" type="button" aria-label="Play the video with sound"><img src="/vsl/poster.jpg" alt="" width="1920" height="1080" fetchpriority="high"><span class="c-poster__scrim" aria-hidden="true"></span><span class="c-poster__play" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11-6.86a1 1 0 0 0 0-1.72l-11-6.86A1 1 0 0 0 8 5.14Z"/></svg></span></button>
+        </div>
+      </div>
+      <div class="c-cta c-reveal c-reveal--4"><a class="c-btn" href="/book/"><span>Book a Call</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13"/><path d="m12 5 7 7-7 7"/></svg></a><p class="c-micro">30 minutes on Zoom</p></div>
+    </div>
+
+    <section class="a-sec" style="padding-top:0">
+      <h2 class="a-h2">The ads behind the numbers</h2>
+      <p class="a-lead">Real ads I made and ran. Press play.</p>
+      <div class="a-ads"><article class="a-ad"><div class="a-ad__media a-ad__media--fb"><video src="/proof/inman-ad.mp4" poster="/proof/inman-ad.jpg" playsinline preload="none" controls hidden></video><img src="/proof/inman-ad.jpg" alt="Justin Inman fitness ad" loading="lazy"><button class="a-ad__play" type="button" data-play aria-label="Play this ad with sound"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11-6.86a1 1 0 0 0 0-1.72l-11-6.86A1 1 0 0 0 8 5.14Z"/></svg></i></button></div><p class="a-ad__tag">Justin Inman</p><p class="a-ad__stat">$14.2K spent on one ad. 7.6x ROAS.</p><p class="a-ad__body">The "all the cardio is making you fat" ad for Justin Inman. $2.68 per new message. I wrote the offer and the video scripts and ran the whole funnel.</p></article><article class="a-ad"><div class="a-ad__media"><video src="/proof/cj-ad.mp4" poster="/proof/cj-ad.jpg" playsinline preload="none" controls hidden></video><img src="/proof/cj-ad.jpg" alt="Channel Junkies ad" loading="lazy"><button class="a-ad__play" type="button" data-play aria-label="Play this ad with sound"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11-6.86a1 1 0 0 0 0-1.72l-11-6.86A1 1 0 0 0 8 5.14Z"/></svg></i></button></div><p class="a-ad__tag">Channel Junkies</p><p class="a-ad__stat">$8.4K spent on one ad. 3.7x back.</p><p class="a-ad__body">One of the ads behind four straight six-figure months. Tracked in Hyros, last click.</p></article><article class="a-ad"><div class="a-ad__media a-ad__media--fb"><iframe data-src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2F100078805581412%2Fposts%2F1088435707126605%2F&show_text=false&width=500" title="Quinten Gish ad" loading="lazy" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe></div><p class="a-ad__tag">My own offer</p><p class="a-ad__stat">$250 per call down to $35. 2x ROAS.</p><p class="a-ad__body">I wanted to launch my own coaching offer to prove I could make a profitable one. I started at $250 per booked call and got it down to $35 in 2 weeks.</p></article></div>
+    </section>
+
+    <section class="a-sec">
+      <h2 class="a-h2">Case studies</h2>
+      <div class="a-cards">
+        <article class="a-card"><p class="a-card__tag">Elysium</p><p class="a-card__stat">$50K/mo to almost $200K/mo in four months.</p><p class="a-card__body">Doubled spend in two weeks while cost per booked call went down.</p></article>
+        <article class="a-card"><p class="a-card__tag">Channel Junkies</p><p class="a-card__stat">They had never made paid ads work.</p><p class="a-card__body">Then four six-figure months in a row.</p></article>
+        <article class="a-card"><p class="a-card__tag">Fitness coaching launch</p><p class="a-card__stat">$311,488 from $36,913 in spend.</p><p class="a-card__body">Brand new ad account. Offer, copy and creative built from scratch. 8.4x held over 8 months.</p></article>
+        <article class="a-card"><p class="a-card__tag">Selna Consulting</p><p class="a-card__stat">$144K in a single month at 7.8x.</p><p class="a-card__body">Added a $7 offer that fixed show-up rates.</p></article>
+        <article class="a-card"><p class="a-card__tag">Kayd Mattinson</p><p class="a-card__stat">First $10K online in 30 days.</p><p class="a-card__body">Never ran a paid ad before. 5x ROAS from the start.</p></article>
+        <article class="a-card"><p class="a-card__tag">Austin Hauge</p><p class="a-card__stat">Doubled spend. Held 4x.</p><p class="a-card__body">Sports fitness coach. Steady scaling plan and constant testing.</p></article>
+        <article class="a-card a-card--wide"><p class="a-card__tag">GoldBoys / Propfellas</p><p class="a-card__stat">5x and 4x ROAS, held at scale.</p><p class="a-card__body">Scaled paid spend profitably for both.</p></article>
+      </div>
+    </section>
+
+    <section class="a-sec" style="padding-bottom:clamp(48px,7vw,88px)">
+      <h2 class="a-h2">Want me on your ads?</h2>
+      <div class="c-cta" style="margin-top:28px"><a class="c-btn" href="/book/"><span>Book a Call</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13"/><path d="m12 5 7 7-7 7"/></svg></a></div>
+      <p class="a-ps"><b>P.S.</b> I charge $5K/month plus a % of profit growth. If that is not for you, let's not waste each other's time.</p>
+    </section>
+
+    <footer class="c-footer"><p>Not affiliated with, endorsed by, or sponsored by Meta.</p><p>Results vary and depend on your offer, market and effort. Nothing here is a guarantee of income.</p><p class="c-footer__muted">&copy; 2026 United Motion, LLC. All rights reserved.</p></footer>
+  </div>
+</main>
+<script>
+(function(){
+  var v=document.querySelector('#vsl video'),p=document.querySelector('#vsl .c-poster');
+  p.addEventListener('click',function(){v.hidden=false;p.hidden=true;v.controls=true;v.muted=false;v.play();});
+  document.querySelectorAll('.a-ad__play').forEach(function(b){b.addEventListener('click',function(){var m=b.parentNode,vd=m.querySelector('video'),im=m.querySelector('img');vd.hidden=false;if(im)im.hidden=true;b.hidden=true;vd.muted=false;vd.play();});});
+  var f=document.querySelector('iframe[data-src]');
+  if(f){var go=function(){if(!f.src)f.src=f.getAttribute('data-src');};
+    if('IntersectionObserver' in window){new IntersectionObserver(function(e,o){if(e[0].isIntersecting){go();o.disconnect();}},{rootMargin:'400px'}).observe(f);}else go();}
+})();
+</script>
+</body>
+</html>
