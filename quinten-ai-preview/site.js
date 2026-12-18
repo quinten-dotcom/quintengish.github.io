@@ -2,6 +2,30 @@ const $=s=>document.querySelector(s)
 const all=s=>[...document.querySelectorAll(s)]
 const clips=[
  [
+  "explain-ink",
+  "Ink Press",
+  "From a bad review to a sneaker ad",
+  20,
+  "Watch the words “too heavy” become the headline “Fly Light.” The sneaker campaign is fictional. I used it to show how one person can take an idea from research to a live test.",
+  "Plan a comic-book explainer around my voice. Pick one customer objection, show how it becomes a headline, then use the same product to show two creative tests."
+ ],
+ [
+  "explain-filter",
+  "The Filter",
+  "Who should your ad turn away?",
+  17,
+  "Orange represents the buyer you want. The wide opening lets everyone in. Watch how changing the opening changes who gets through. This is an analogy from my copywriting class.",
+  "Plan a 3D demonstration of my point. Use one color for the intended audience, a second for everyone else. Show the same mechanism before and after the change in copy."
+ ],
+ [
+  "explain-night",
+  "Night Shift",
+  "What keeps a freelancer up at night?",
+  15,
+  "The calendar moves forward while the desk stays in place. When the next payment fails to arrive, the empty screen explains the worry. The months are illustrative.",
+  "Plan a pixel-art explainer from my narration. Keep the camera at one desk. Show the payment arriving twice, then break the pattern and let the audience see what changed."
+ ],
+ [
   "gold-rush",
   "Gold Rush",
   "What does a client actually hire me for?",
@@ -77,7 +101,7 @@ const clips=[
   "lesson-position",
   "Positioning",
   "Who is this offer for?",
-  11,
+  7,
   "Listen for the three filters in my opening sentence. I name the buyer, their monthly revenue and how they get customers.",
   "Write the first line of your pitch. Who do you serve, what makes them a fit and how would they recognize themselves in the first five seconds?"
  ],
@@ -85,7 +109,7 @@ const clips=[
   "lesson-copy",
   "Copywriting",
   "Who should skip your ad?",
-  29,
+  26,
   "In this recorded class, Quinten draws the difference between attracting a crowd and attracting your ideal buyer.",
   "Read your opening line. Add a detail that helps an unqualified buyer recognize the offer isn’t for them."
  ],
@@ -169,7 +193,7 @@ for(const d of [player,setup]){
   // close events may arrive after another clip was opened.
   if(d.open)return
   if(d===player){film.pause();film.removeAttribute('src');film.replaceChildren();film.load()}
-  sync()
+  sync();syncDeck()
  }
 }
 $('.setup').onclick=()=>{setup.showModal();sync()}
@@ -181,19 +205,20 @@ function openClip(name,match=false){
  const [id,style,title,,insight,brief]=clips.find(c=>c[0]===name)
  const lesson=id.startsWith('lesson')
  const explainer=id.startsWith('explain-')
+ const feature=["explain-ink", "explain-filter", "explain-night"].includes(id)
  player.className=lesson?'lesson':''
  $('#player .label').textContent=style
  $('#clip-name').textContent=title
  $('.insight').textContent=insight
  $('.compare').hidden=!['slick','highbrow'].includes(id)
  for(const button of all('[data-cut]'))button.setAttribute('aria-pressed',String(button.dataset.cut===id))
- $('#player h3').textContent=lesson?'Try this exercise':'Try a similar prompt'
- $('.prompt').textContent=lesson?brief:explainer?'Use Quinten AI to make a vertical explainer. '+brief+' Send me a private upload link first.':id==='reel'?'Use Quinten AI. '+brief:'Use Quinten AI to edit my vertical footage in '+style+'. '+brief+' Give me the private upload link.'
- $('#player small').textContent=lesson?'Recorded by Quinten Gish':id==='reel'?'Directed montage · Windows, Napkin and Gold Rush':id==='explain-cards'?'Quinten AI render · Excerpt from my outdoor recording':'Directed example · My footage and voice. Automated edits vary.'
+ $('#player h3').textContent=lesson?'Try this exercise':feature?'Try this creative brief':'Try a similar prompt'
+ $('.prompt').textContent=lesson?brief:feature?'Use Quinten AI. '+brief+' Start with a timed shot list and tell me which shots need custom work.':explainer?'Use Quinten AI to make a vertical explainer. '+brief+' Send me a private upload link first.':id==='reel'?'Use Quinten AI. '+brief:'Use Quinten AI to edit my vertical footage in '+style+'. '+brief+' Give me the private upload link.'
+ $('#player small').textContent=lesson?'Recorded by Quinten Gish':feature?'Custom animation with my recorded voice. This film was directed for the gallery.':id==='reel'?'Directed montage · Windows, Napkin and Gold Rush':id==='explain-cards'?'Quinten AI render · Excerpt from my outdoor recording':'Directed example · My footage and voice. Automated edits vary.'
  $('#player .copybtn').textContent=lesson?'Copy exercise':'Copy prompt'
  const track=document.createElement('track')
- track.kind='captions';track.label='English';track.srclang='en';track.src=id+'.vtt'
- film.pause();film.preload='auto';film.replaceChildren(track);film.poster=id+'.jpg';film.src=id+'.mp4';film.load()
+ track.kind='captions';track.label='English';track.srclang='en';track.src=id+'.vtt?v=films2'
+ film.pause();film.preload='auto';film.replaceChildren(track);film.poster=id+'.jpg';film.src=id+'.mp4?v=films2';film.load()
  if(!player.open){player.showModal();player.scrollTop=0}
  film.onloadedmetadata=match?()=>{film.currentTime=restart?0:Math.min(position,film.duration)}:null
  sync();syncDeck();if(resume)film.play().catch(()=>{})
@@ -231,7 +256,7 @@ function syncDeck(){
   const v=b.querySelector('video'),r=b.getBoundingClientRect()
   const visible=r.right>0&&r.left<innerWidth&&r.bottom>0&&r.top<innerHeight
   const near=Math.abs(r.left+r.width/2-innerWidth/2)<r.width*.6
-  if(!active||!visible||!(aim?b===aim:innerWidth<850?near:i===3||i===0||i===5)){v.pause();continue}
+  if(!active||!visible||!(aim?b===aim:innerWidth<850?near:i===3||i===2||i===4)){v.pause();continue}
   if(!v.getAttribute('src'))v.src=v.dataset.preview
   v.muted=true;v.play().catch(()=>{})
  }
@@ -285,3 +310,20 @@ $('#copyHook').onclick=async e=>{
 displayBrief()
 
 
+
+const picks=all('[data-pick]'), films=all('.exGrid .tile')
+function showCollection(value){
+ for(const button of picks)button.setAttribute('aria-pressed',String(button.dataset.pick===value))
+ for(const tile of films)tile.hidden=value!=='all'&&!tile.dataset.group.split(' ').includes(value)
+}
+for (const button of picks)button.onclick=()=>showCollection(button.dataset.pick)
+function fromURL(){
+ const key=location.hash.slice(1)
+ if(key==='gallery'||key==='explainers'){
+   if(key==='gallery')showCollection('all')
+   $('#explainers').scrollIntoView({behavior:'instant'})
+ }
+ if(clips.some(c=>c[0]===key)&&!player.open)openClip(key)
+}
+window.addEventListener('hashchange',fromURL)
+if(location.hash)requestAnimationFrame(fromURL)

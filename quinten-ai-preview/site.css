@@ -248,3 +248,15 @@ dialog{padding:34px 20px 22px}dialog h2{font-size:27px}dialog p{font-size:14px}#
 .exGrid .watch{left:7px;bottom:8px;width:28px;height:28px}
 .exGrid time{right:7px;bottom:9px}
 }
+
+.filmPicks{margin:28px auto 0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.filmPicks button{border-radius:100px;padding:10px 18px;border:1px solid #ffffff40;font-size:14px;color:#d0dcfa}
+.filmPicks button[aria-pressed=true]{background:white;color:#060e24;font-weight:600}
+.exGrid .tile[hidden]{display:none}
+.exGrid .tile .category{color:#92bdff}
+.exGrid .tile[data-film=explain-cards] .category{color:#6aeccc}
+#explainers .fine{color:#b2bfdb;max-width:565px;line-height:1.4;margin:0 auto 18px}
+@media(max-width:670px){
+ .filmPicks{display:grid;grid-template-columns:1fr 1fr;max-width:410px;gap:7px}
+ .filmPicks button{padding:10px 6px;font-size:13px}
+}
