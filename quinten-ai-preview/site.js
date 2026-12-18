@@ -24,8 +24,101 @@ const clips=[
   15,
   "The calendar moves forward while the desk stays in place. When the next payment fails to arrive, the empty screen explains the worry. The months are illustrative.",
   "Plan a pixel-art explainer from my narration. Keep the camera at one desk. Show the payment arriving twice, then break the pattern and let the audience see what changed."
+ ],
+ [
+  "style-12",
+  "Split Shift",
+  "What changed when AI joined the team?",
+  11,
+  "Two physical keys lock together as the boundary between writing and buying disappears.",
+  "Split my portrait down the middle, then snap the copy and media keys into one AI-assisted control."
+ ],
+ [
+  "style-20",
+  "Proof Press",
+  "Why learn to write when AI can draft?",
+  13,
+  "Watching a press print the same promise over and over makes the value of a specific human edit visible.",
+  "Turn a generic promise into a concrete outcome for a new photographer."
+ ],
+ [
+  "style-13",
+  "Escapement",
+  "What does it take to run a campaign?",
+  9,
+  "A single watch hand connects the five tasks in the order they happen.",
+  "Build a brass mechanism under my face and advance its pointer from research through launch as I speak."
+ ],
+ [
+  "style-21",
+  "Cadence Scope",
+  "Can you hear the repeated opening?",
+  10,
+  "Aligning three sentence openings on a moving trace shows the rhythm a reader can predict.",
+  "Write three short lines with the same opening, then vary the rhythm of the second."
+ ],
+ [
+  "style-22",
+  "Iris Study",
+  "Which words give an AI draft away?",
+  8,
+  "A contracting pupil brings a vague adjective into focus before a measurable action takes its place.",
+  "Replace “seamless checkout” with a precise description of what the buyer does."
+ ],
+ [
+  "style-23",
+  "Switchworks",
+  "What are the two jobs of a message?",
+  14,
+  "A moving switch sends two kinds of cargo down separate tracks so you can follow both audience decisions at once.",
+  "Write a line for experienced runners that lets beginners know the pace will be too fast."
+ ],
+ [
+  "style-24",
+  "Night Bloom",
+  "Who else will your offer attract?",
+  8,
+  "Different moths following the same flower show why attracting an ideal buyer only answers half the question.",
+  "Name the buyer your headline attracts and one unintended reader who could also say yes."
  ]
 ]
+const tiles=all('.exGrid [data-film]'),picks=all('[data-pick]'),search=$('#findStyle'),more=$('#moreFilms')
+let filtered=tiles,selected='all',limit=8
+function updateGrid(){
+ $('.mobilePick').value=selected
+ const words=search.value.trim().toLowerCase().split(/\s+/)
+ filtered=tiles.filter(b=>(selected==='all'||selected===b.dataset.group)&&words.every(w=>b.textContent.toLowerCase().includes(w)))
+ const visible=new Set(filtered.slice(0,limit))
+ for(const b of tiles)b.hidden=!visible.has(b)
+ for(const b of picks)b.setAttribute('aria-pressed',String(b.dataset.pick===selected))
+ const n=filtered.length
+ $('#found').textContent=n?'Showing '+visible.size+' of '+n+(n===1?' film':' films'):'No matches. Try another style or topic.'
+ more.hidden=limit>=n
+ more.textContent='Show '+Math.min(8,n-limit)+' more'
+ $('#resetFilms').hidden=!search.value&&selected==='all'
+}
+$('.mobilePick').onchange=e=>{selected=e.target.value;limit=8;updateGrid()}
+search.oninput=()=>{limit=8;updateGrid()}
+for(const b of picks)b.onclick=()=>{limit=8;selected=b.dataset.pick;updateGrid()}
+$('#resetFilms').onclick=()=>{selected='all';limit=8;search.value='';updateGrid();search.focus()}
+more.onclick=()=>{
+ const next=filtered[limit]
+ limit+=8;updateGrid()
+ if(next){next.focus({preventScroll:true});next.scrollIntoView({block:'start',behavior:'instant'})}
+}
+function sequence(name){
+ const list=filtered.some(b=>b.dataset.film===name)?filtered:tiles
+ const i=list.findIndex(b=>b.dataset.film===name)
+ $('#position').textContent=(i+1)+' / '+list.length
+ for(const b of all('[data-skip]')){
+  b.disabled=list.length<=1
+  const target=list[(i+Number(b.dataset.skip)+list.length)%list.length]
+  b.onclick=()=>openClip(target.dataset.film)
+  b.setAttribute('aria-label',(Number(b.dataset.skip)<0?'Previous film, ':'Next film, ')+target.querySelector('strong').textContent)
+ }
+}
+updateGrid()
+
 const stage=$('.stage'),player=$('#player'),preview=$('.mainfilm video'),film=$('#player video'),setup=$('#setup')
 const reduced=matchMedia('(prefers-reduced-motion: reduce)')
 let client='ChatGPT',step=0,playing=!reduced.matches,visible=false,timer
@@ -130,6 +223,9 @@ function openClip(name,fromLink=false){
  ++playKey
  clearTimeout(loadTimer)
  player.dataset.clip=id
+ sequence(id)
+ player.scrollTop=0
+ if(clips.some(c=>'#'+c[0]===location.hash))history.replaceState(null,'','#'+id)
  directFilm.href=id+'.mp4'
  directFilm.setAttribute('aria-label','Open '+style+' as an MP4')
  tapPlay.hidden=true
@@ -139,11 +235,11 @@ function openClip(name,fromLink=false){
  $('.insight').textContent=insight
  $('#player h3').textContent='Try this creative brief'
  $('.prompt').textContent='Use Quinten AI. '+brief+' Start with a timed shot list and tell me which shots need custom work.'
- $('#player small').textContent='Custom animation with my recorded voice. This film was directed for the gallery.'
+ $('#player small').textContent='I recorded this narration. The film uses custom animation made for this gallery.'
  $('#player .copybtn').textContent='Copy prompt'
  const track=document.createElement('track')
- track.kind='captions';track.label='English';track.srclang='en';track.src=id+'.vtt?v=original4'
- film.pause();film.preload=fromLink?'metadata':'auto';film.replaceChildren(track);film.poster=id+'.jpg';film.src=id+'.mp4?v=original4';film.load()
+ track.kind='captions';track.label='English';track.srclang='en';track.src=id+'.vtt?v=778ae685bd'
+ film.pause();film.preload=fromLink?'metadata':'auto';film.replaceChildren(track);film.poster=id+'.jpg';film.src=id+'.mp4?v=778ae685bd';film.load()
  if(!player.open){player.showModal();player.scrollTop=0}
  sync();syncDeck()
  if(fromLink)showPlay()

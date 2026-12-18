@@ -282,3 +282,45 @@ dialog{padding:34px 20px 22px}dialog h2{font-size:27px}dialog p{font-size:14px}#
 }
 .end .wide{display:flex;justify-content:center;align-items:center;text-align:center}
 .end .wide>div{max-width:680px;padding:28px 0 58px}
+
+.find{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;margin:18px auto 0}
+.find input{min-height:46px;border:1px solid #55709f;border-radius:10px;background:#0a1530;color:white;padding:0 14px;width:min(300px,100%);font-size:16px}
+.find input::placeholder{color:#b3c9ed}
+.find button{text-decoration:underline;text-underline-offset:4px}
+#found{font-size:14px;color:#c0d4f5;font-variant-numeric:tabular-nums}
+#moreFilms{border:1px solid #afcbff;border-radius:100px;min-height:46px;padding:0 24px;margin-bottom:24px;font-weight:600}
+#moreFilms:hover{background:white;color:#060d20}
+#explainers .tile{scroll-margin-top:72px}
+#explainers .tile strong{font-size:clamp(20px,2vw,25px);overflow-wrap:anywhere}
+#explainers .category{line-height:1.4}
+#explainers .exGrid:empty{margin:0}
+@media(min-width:945px){.exGrid{max-width:1090px;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 22px}}
+@media(min-width:671px) and (max-width:944px){.exGrid{grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 16px}}
+@media(max-width:670px){
+ .exGrid{max-width:510px;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}
+ .exGrid .tile{display:block}
+ .exGrid .category{margin-top:12px}
+ #explainers .tile strong{font-size:19px}
+ #explainers .sub{font-size:13px}
+ .filmPicks{gap:7px}
+ .filmPicks button{font-size:13px;padding:11px 13px}
+ #player .detail{padding-top:16px}
+}
+#explainers button:focus-visible,#findStyle:focus-visible{outline:3px solid #91dbff;outline-offset:3px}
+.queue{display:flex;align-items:center;justify-content:space-between;background:#0b1833;color:white;border-top:1px solid #35425e}
+.queue button{font-size:14px;min-height:44px;padding:0 16px;font-weight:600}
+.queue button:disabled{cursor:default}
+.queue span{font-size:13px;font-variant-numeric:tabular-nums;color:#c2d9fb}
+#player .screen video{max-height:calc(91dvh - 96px)}
+@media(max-width:680px){#player .screen video{max-height:52dvh}}
+
+.mobilePick{display:none}
+@media(max-width:670px){
+ #explainers .filmPicks{display:none}
+ #explainers .find{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:12px;margin:4px auto 0;max-width:510px}
+ .mobilePick{display:block;min-width:0;max-width:100%;height:46px;font:inherit;font-size:16px;background:#f0f5ff;color:#081231;border:0;border-radius:10px;padding:0 6px}
+ #findStyle{min-width:0;padding:0 9px}
+ #found{grid-column:1/-1}
+ #resetFilms{grid-column:1/-1}
+ #explainers .exGrid{margin-top:18px}
+}
