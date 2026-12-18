@@ -192,17 +192,63 @@ for(const d of [player,setup]){
  d.onclose=()=>{
   // close events may arrive after another clip was opened.
   if(d.open)return
-  if(d===player){film.pause();film.removeAttribute('src');film.replaceChildren();film.load()}
+  if(d===player){
+   ++playKey
+   clearTimeout(loadTimer)
+   if(location.hash==='#'+player.dataset.clip)history.replaceState(null,'',location.pathname+location.search)
+   film.pause();film.removeAttribute('src');film.replaceChildren();film.load()}
   sync();syncDeck()
  }
 }
 $('.setup').onclick=()=>{setup.showModal();sync()}
-function openClip(name,match=false){
+const tapPlay=$('.tapPlay'), directFilm=$('.directFilm'), playMessage=$('.playMessage')
+let playKey=0,loadTimer
+function showPlay(message=''){
+ clearTimeout(loadTimer)
+ if(!player.open)return
+ playMessage.textContent=message
+ tapPlay.hidden=false
+ tapPlay.querySelector('span').textContent=film.error?'Retry video':film.ended?'Replay':'Play video'
+}
+function attemptPlay(){
+ const key=++playKey
+ clearTimeout(loadTimer)
+ tapPlay.hidden=true
+ playMessage.textContent=''
+ if(film.error)film.load()
+ loadTimer=setTimeout(()=>{
+  if(key===playKey&&player.open)playMessage.textContent='Still loading? Try Open MP4.'
+ },5500)
+ function fail(error){
+  if(key===playKey&&player.open)
+    showPlay(error?.name==='NotAllowedError'?'Tap Play video to start.':'Can’t play here? Try Open MP4.')
+ }
+ try{film.play()?.catch(fail)}catch(error){fail(error)}
+}
+tapPlay.onclick=attemptPlay
+film.addEventListener('playing',()=>{
+ clearTimeout(loadTimer)
+ playMessage.textContent=''
+ tapPlay.hidden=true
+})
+film.addEventListener('error',()=>{
+ if(film.hasAttribute('src')&&film.error)showPlay('Playback failed. Try Open MP4.')
+})
+film.addEventListener('ended',()=>showPlay())
+function openClip(name,match=false,fromLink=false){
  const position=match?film.currentTime:0
  const restart=match&&(film.ended||position>=film.duration-.05)
  const resume=!match||!film.paused||restart
  clearTimeout($('#player .copybtn').restore)
  const [id,style,title,,insight,brief]=clips.find(c=>c[0]===name)
+ if(typeof player.showModal!=='function'){location.href=id+'.mp4';return}
+ ++playKey
+ clearTimeout(loadTimer)
+ player.dataset.clip=id
+ directFilm.href=id+'.mp4'
+ directFilm.setAttribute('aria-label','Open '+style+' as an MP4')
+ tapPlay.hidden=true
+ playMessage.textContent=''
  const lesson=id.startsWith('lesson')
  const explainer=id.startsWith('explain-')
  const feature=["explain-ink", "explain-filter", "explain-night"].includes(id)
@@ -217,11 +263,13 @@ function openClip(name,match=false){
  $('#player small').textContent=lesson?'Recorded by Quinten Gish':feature?'Custom animation with my recorded voice. This film was directed for the gallery.':id==='reel'?'Directed montage · Windows, Napkin and Gold Rush':id==='explain-cards'?'Quinten AI render · Excerpt from my outdoor recording':'Directed example · My footage and voice. Automated edits vary.'
  $('#player .copybtn').textContent=lesson?'Copy exercise':'Copy prompt'
  const track=document.createElement('track')
- track.kind='captions';track.label='English';track.srclang='en';track.src=id+'.vtt?v=films2'
- film.pause();film.preload='auto';film.replaceChildren(track);film.poster=id+'.jpg';film.src=id+'.mp4?v=films2';film.load()
+ track.kind='captions';track.label='English';track.srclang='en';track.src=id+'.vtt?v=play3'
+ film.pause();film.preload=fromLink?'metadata':'auto';film.replaceChildren(track);film.poster=id+'.jpg';film.src=id+'.mp4?v=play3';film.load()
  if(!player.open){player.showModal();player.scrollTop=0}
  film.onloadedmetadata=match?()=>{film.currentTime=restart?0:Math.min(position,film.duration)}:null
- sync();syncDeck();if(resume)film.play().catch(()=>{})
+ sync();syncDeck()
+ if(fromLink)showPlay()
+ else if(resume)attemptPlay()
 }
 all('[data-film]').forEach(b=>b.onclick=()=>openClip(b.dataset.film))
 all('.copybtn').forEach(b=>b.onclick=async()=>{
@@ -323,7 +371,7 @@ function fromURL(){
    if(key==='gallery')showCollection('all')
    $('#explainers').scrollIntoView({behavior:'instant'})
  }
- if(clips.some(c=>c[0]===key)&&!player.open)openClip(key)
+ if(clips.some(c=>c[0]===key)&&!player.open)openClip(key,false,true)
 }
 window.addEventListener('hashchange',fromURL)
 if(location.hash)requestAnimationFrame(fromURL)

@@ -260,3 +260,16 @@ dialog{padding:34px 20px 22px}dialog h2{font-size:27px}dialog p{font-size:14px}#
  .filmPicks{display:grid;grid-template-columns:1fr 1fr;max-width:410px;gap:7px}
  .filmPicks button{padding:10px 6px;font-size:13px}
 }
+
+.mediaFrame{position:relative}
+.screen .tapPlay:not([hidden]){position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:10px;background:#fff;color:#081737;font:720 17px Archivo,sans-serif;white-space:nowrap;box-shadow:0 6px 36px #02091e85;padding:16px 24px;border-radius:40px;z-index:2}
+.tapPlay svg{width:23px;color:#2059ea}
+.phoneActions{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;column-gap:25px;padding:0 10px;background:#07142b;color:#ecf3ff}
+.phoneActions a{display:inline-flex;align-items:center;min-height:47px;font-weight:600;font-size:14px;text-decoration:underline;text-underline-offset:4px}
+.playMessage:not(:empty){display:block;width:100%;text-align:center;padding-top:11px;color:#ffd391;font-size:14px}
+.playMessage:empty{display:none}
+.phoneLink,.noJS{display:inline-block;text-decoration:underline;text-underline-offset:4px;color:#c0dcff;font-weight:600;padding:16px;font-size:15px}
+.phoneLink+.filmPicks{margin-top:6px}
+.noJS{display:block;text-align:center;background:#0b1a34;color:white}
+#player .dismiss{z-index:6}
+@media(max-width:680px){#player .screen video{max-height:54vh;max-height:54dvh}}
