@@ -273,3 +273,12 @@ dialog{padding:34px 20px 22px}dialog h2{font-size:27px}dialog p{font-size:14px}#
 .noJS{display:block;text-align:center;background:#0b1a34;color:white}
 #player .dismiss{z-index:6}
 @media(max-width:680px){#player .screen video{max-height:54vh;max-height:54dvh}}
+
+@media(min-width:981px){
+ .showcase{--width:clamp(190px,min(20vw,26vh),300px);max-width:1120px}
+ .shelf{gap:3%;padding:56px 0 45px}
+ .shot2{--roll:-6deg;--drop:2%}
+ .shot4{--roll:6deg;--drop:2%}
+}
+.end .wide{display:flex;justify-content:center;align-items:center;text-align:center}
+.end .wide>div{max-width:680px;padding:28px 0 58px}
